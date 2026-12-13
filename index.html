@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dana Design — استوديو تصميم جرافيك، هوية بصرية، حملات سوشيال ميديا، ونمذجة ثلاثية الأبعاد (Blender)." />
+  <meta property="og:title" content="Dana Design | استوديو التصميم الإبداعي" />
+  <meta property="og:description" content="بناء الهويات البصرية الاحترافية، حملات السوشيال ميديا، والنمذجة ثلاثية الأبعاد عبر Blender." />
+  <meta property="og:image" content="assets/dana-workspace.png" />
+  <title>Dana Design | دانا ديزاين — استوديو التصميم الإبداعي</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/dana-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- الشريط العلوي -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#hero" class="brand" aria-label="Dana Design Home">
+        <div class="brand-mark">
+          <img src="assets/dana-logo.svg" alt="Dana Design Logo" class="brand-logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">DANA DESIGN</span>
+          <span class="brand-sub" data-ar="استوديو التصميم الإبداعي" data-en="Creative Design Studio">استوديو التصميم الإبداعي</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="التنقل الرئيسي">
+        <a href="#hero" class="nav-link active" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <a href="#portfolio" class="nav-link" data-ar="الأعمال" data-en="Portfolio">الأعمال</a>
+        <a href="#branding" class="nav-link" data-ar="الهوية البصرية" data-en="Branding">الهوية البصرية</a>
+        <a href="#social" class="nav-link" data-ar="السوشيال ميديا" data-en="Social Media">السوشيال ميديا</a>
+        <a href="#blender" class="nav-link" data-ar="نمذجة 3D" data-en="3D Blender">نمذجة 3D</a>
+        <a href="#services" class="nav-link" data-ar="الخدمات" data-en="Services">الخدمات</a>
+        <a href="#contact" class="nav-link" data-ar="تواصل" data-en="Contact">تواصل</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button id="langToggle" class="control-btn" type="button" aria-label="تغيير اللغة">
+          <span class="btn-label" id="langLabel">EN</span>
+        </button>
+        <button id="themeToggle" class="control-btn icon-only" type="button" aria-label="تغيير المظهر">
+          <span id="themeIcon" aria-hidden="true">☾</span>
+        </button>
+        <a href="https://wa.me/970567690523" target="_blank" rel="noopener" class="btn btn-primary btn-sm nav-cta" data-ar="ابدأ مشروعك" data-en="Start a Project">ابدأ مشروعك</a>
+        <button id="menuToggle" class="menu-btn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- القسم التعريفي -->
+  <section id="hero" class="hero-section">
+    <div class="hero-ambient" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div class="hero-bio">
+        <div class="availability-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-ar="متاحة لمشاريع التصميم والهويات الجديدة" data-en="Available for New Brand & 3D Projects">متاحة لمشاريع التصميم والهويات الجديدة</span>
+        </div>
+
+        <h1 class="hero-title" data-ar="أحوّل أفكارك إلى حضور بصري رسمي يترك أثراً." data-en="Crafting elevated visual identities & 3D experiences that endure.">
+          أحوّل أفكارك إلى حضور بصري رسمي يترك أثراً.
+        </h1>
+
+        <p class="bio-text"
+           data-ar="مصممة جرافيك بخبرة تتجاوز السنتين في تحويل الأفكار إلى حضور بصري متكامل يترك أثراً. أتخصص في بناء الهويات البصرية الاحترافية، وتصميم حملات وإعلانات السوشيال ميديا الجذابة، إلى جانب النمذجة ثلاثية الأبعاد وتصميم المنتجات المتحركة عبر برنامج Blender. أؤمن بأن التصميم الناجح يجمع بين البساطة الأنيقة، الرسالة الواضحة، والتنفيذ الدقيق الذي يرفع من قيمة علامتك التجارية."
+           data-en="Graphic designer with over two years of experience turning concepts into cohesive, high-impact visual identities. I specialize in brand systems, strategic social media campaigns, and photorealistic 3D product modeling & animation in Blender—blending refined simplicity with meticulous execution to elevate your brand.">
+          مصممة جرافيك بخبرة تتجاوز السنتين في تحويل الأفكار إلى حضور بصري متكامل يترك أثراً. أتخصص في بناء الهويات البصرية الاحترافية، وتصميم حملات وإعلانات السوشيال ميديا الجذابة، إلى جانب النمذجة ثلاثية الأبعاد وتصميم المنتجات المتحركة عبر برنامج Blender. أؤمن بأن التصميم الناجح يجمع بين البساطة الأنيقة، الرسالة الواضحة، والتنفيذ الدقيق الذي يرفع من قيمة علامتك التجارية.
+        </p>
+
+        <div class="skills-tags" aria-label="التخصصات">
+          <span data-ar="الهوية البصرية والشعارات" data-en="Brand Identity & Logos">الهوية البصرية والشعارات</span>
+          <span data-ar="حملات السوشيال ميديا" data-en="Social Media Campaigns">حملات السوشيال ميديا</span>
+          <span data-ar="النمذجة ثلاثية الأبعاد (Blender)" data-en="3D Modeling (Blender)">النمذجة ثلاثية الأبعاد (Blender)</span>
+          <span data-ar="تصميم التغليف والموكاب" data-en="Packaging & Mockups">تصميم التغليف والموكاب</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn btn-primary" data-ar="استكشف الأعمال" data-en="Explore Portfolio">استكشف الأعمال</a>
+          <a href="#services" class="btn btn-outline" data-ar="اطلب تسعيرة مشروعك" data-en="Request a Quote">اطلب تسعيرة مشروعك</a>
+          <a href="https://www.instagram.com/dana.design01/" target="_blank" rel="noopener" class="btn btn-ghost" data-ar="إنستغرام" data-en="Instagram">إنستغرام</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <strong>+2</strong>
+            <span data-ar="سنوات خبرة متخصصة" data-en="Years Experience">سنوات خبرة متخصصة</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <strong>+30</strong>
+            <span data-ar="مشروع وتصميم منفّذ" data-en="Delivered Designs">مشروع وتصميم منفّذ</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <strong>2D · 3D</strong>
+            <span data-ar="حلول بصرية متكاملة" data-en="End-to-End Visuals">حلول بصرية متكاملة</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="portrait-card">
+          <div class="portrait-media">
+            <img src="assets/portrait.png" alt="Dana Design — Graphic & 3D Designer" class="portrait-img" />
+          </div>
+          <div class="portrait-meta" dir="ltr">
+            <div>
+              <span class="meta-kicker">01 / CREATIVE DIRECTOR</span>
+              <strong>DANA DESIGN STUDIO</strong>
+            </div>
+            <span class="meta-year">EST. 2024</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- شريط مجالات الخبرة -->
+  <section class="capabilities-strip" aria-label="مجالات العمل">
+    <div class="container capabilities-grid">
+      <div class="cap-item">
+        <span class="cap-num">01</span>
+        <div>
+          <h2 data-ar="الهوية البصرية" data-en="Brand Systems">الهوية البصرية</h2>
+          <p data-ar="شعارات هندسية، أدلة استخدام، ومطبوعات رسمية متناسقة." data-en="Geometric logos, brand guidelines, and cohesive stationery.">شعارات هندسية، أدلة استخدام، ومطبوعات رسمية متناسقة.</p>
+        </div>
+      </div>
+      <div class="cap-item">
+        <span class="cap-num">02</span>
+        <div>
+          <h2 data-ar="التسويق البصري" data-en="Digital Campaigns">التسويق البصري</h2>
+          <p data-ar="تصاميم سوشيال ميديا وإعلانات تجارية ترفع معدل التفاعل." data-en="High-converting social media visuals and commercial ad sets.">تصاميم سوشيال ميديا وإعلانات تجارية ترفع معدل التفاعل.</p>
+        </div>
+      </div>
+      <div class="cap-item">
+        <span class="cap-num">03</span>
+        <div>
+          <h2 data-ar="التغليف والموكاب" data-en="Packaging & Print">التغليف والموكاب</h2>
+          <p data-ar="مخططات قص طباعية دقيقة وموكاب واقعي جاهز للعرض." data-en="Production-ready dielines and realistic packaging mockups.">مخططات قص طباعية دقيقة وموكاب واقعي جاهز للعرض.</p>
+        </div>
+      </div>
+      <div class="cap-item">
+        <span class="cap-num">04</span>
+        <div>
+          <h2 data-ar="النمذجة 3D" data-en="3D Visualization">النمذجة 3D</h2>
+          <p data-ar="إخراج سينمائي وتحريك منتجات ثلاثية الأبعاد عبر Blender." data-en="Cinematic 3D modeling, shaders, lighting, and product motion.">إخراج سينمائي وتحريك منتجات ثلاثية الأبعاد عبر Blender.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- معرض الأعمال -->
+  <main id="portfolio" class="portfolio-wrapper">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker" data-ar="معرض الأعمال المختار" data-en="SELECTED WORKS">معرض الأعمال المختار</span>
+        <h2 data-ar="أعمال مصنّفة بمعايير تنفيذ احترافية" data-en="Curated Portfolio Across Disciplines">أعمال مصنّفة بمعايير تنفيذ احترافية</h2>
+        <p data-ar="تصفّح المشاريع حسب التخصص واضغط على أي تصميم لعرضه بدقته الكاملة." data-en="Filter projects by discipline and click any visual to inspect full-resolution details.">
+          تصفّح المشاريع حسب التخصص واضغط على أي تصميم لعرضه بدقته الكاملة.
+        </p>
+
+        <div class="filter-bar" role="tablist" aria-label="تصنيف الأعمال">
+          <button class="filter-btn active" type="button" data-filter="all" data-ar="عرض الكل" data-en="All Works">عرض الكل</button>
+          <button class="filter-btn" type="button" data-filter="dental" data-ar="تصاميم الأسنان" data-en="Dental Care">تصاميم الأسنان</button>
+          <button class="filter-btn" type="button" data-filter="branding" data-ar="الهوية البصرية والتغليف" data-en="Branding & Packaging">الهوية البصرية والتغليف</button>
+          <button class="filter-btn" type="button" data-filter="social" data-ar="السوشيال ميديا والإعلانات" data-en="Social & Ads">السوشيال ميديا والإعلانات</button>
+          <button class="filter-btn" type="button" data-filter="blender" data-ar="النمذجة 3D" data-en="3D Blender">النمذجة 3D</button>
+        </div>
+      </div>
+
+      <!-- 1. قسم تصاميم الأسنان -->
+      <section id="dental" class="category-block reveal" data-category="dental">
+        <div class="category-header">
+          <div>
+            <span class="category-index">01</span>
+            <h3 data-ar="تصاميم عيادات الأسنان" data-en="Dental Clinic Visuals">تصاميم عيادات الأسنان</h3>
+          </div>
+          <span class="category-pill" data-ar="3 تصاميم طبية وتوعوية" data-en="3 Medical & Awareness Visuals">3 تصاميم طبية وتوعوية</span>
+        </div>
+        <div class="work-grid cols-3 ratio-4-5">
+          <article class="work-card" tabindex="0" data-title-ar="رعاية متكاملة لأسنانك باحترافية" data-title-en="Comprehensive Professional Dental Care" data-sub-ar="بوست سوشيال ميديا طبي" data-sub-en="Medical Social Post">
+            <div class="work-media">
+              <img src="assets/dental-1.jpeg" alt="رعاية متكاملة لأسنانك باحترافية" loading="lazy" />
+            </div>
+            <div class="work-meta">
+              <h4 data-ar="رعاية متكاملة لأسنانك باحترافية" data-en="Comprehensive Dental Care">رعاية متكاملة لأسنانك باحترافية</h4>
+              <span data-ar="بوست سوشيال ميديا طبي" data-en="Medical Social Post">بوست سوشيال ميديا طبي</span>
+            </div>
+          </article>
+
+          <article class="work-card" tabindex="0" data-title-ar="أوقف التسوس الصغير قبل أن يكبر" data-title-en="Stop Small Cavities Before They Grow" data-sub-ar="تصميم توعوي ثلاثي الأبعاد" data-sub-en="3D Awareness Visual">
+            <div class="work-media">
+              <img src="assets/dental-2.jpeg" alt="أوقف التسوس الصغير قبل أن يكبر" loading="lazy" />
+            </div>
+            <div class="work-meta">
+              <h4 data-ar="أوقف التسوس الصغير قبل أن يكبر" data-en="Cavity Prevention Campaign">أوقف التسوس الصغير قبل أن يكبر</h4>
+              <span data-ar="تصميم توعوي ثلاثي الأبعاد" data-en="3D Awareness Visual">تصميم توعوي ثلاثي الأبعاد</span>
+            </div>
+          </article>
+
+          <article class="work-card" tabindex="0" data-title-ar="أسنان طفلك محتاجة رعاية من أول يوم" data-title-en="Your Child's Teeth Need Care From Day One" data-sub-ar="حملة طب أسنان الأطفال" data-sub-en="Pediatric Dental Campaign">
+            <div class="work-media">
+              <img src="assets/dental-3.jpeg" alt="أسنان طفلك محتاجة رعاية من أول يوم" loading="lazy" />
+            </div>
+            <div class="work-meta">
+              <h4 data-ar="أسنان طفلك محتاجة رعاية من أول يوم" data-en="Pediatric Dental Care">أسنان طفلك محتاجة رعاية من أول يوم</h4>
+              <span data-ar="حملة طب أسنان الأطفال" data-en="Pediatric Dental Campaign">حملة طب أسنان الأطفال</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2. قسم الهوية البصرية والتغليف -->
+      <section id="branding" class="category-block reveal" data-category="branding">
+        <div class="category-header">
+          <div>
+            <span class="category-index">02</span>
+            <h3 data-ar="الهوية البصرية وتصميم التغليف" data-en="Brand Identity & Packaging">الهوية البصرية وتصميم التغليف</h3>
+          </div>
+          <span class="category-pill" data-ar="10 تطبيقات هوية وتغليف" data-en="10 Identity & Packaging Assets">10 تطبيقات هوية وتغليف</span>
+        </div>
+
+        <div class="sub-group">
+          <div class="sub-group-head">
+            <h4 data-ar="هوية متجر مياسا (Mayyasa Cat House)" data-en="Mayyasa Cat House — Brand Identity">هوية متجر مياسا (Mayyasa Cat House)</h4>
+          </div>
+          <div class="work-grid cols-4 ratio-4-3">
+            <article class="work-card" tabindex="0" data-title-ar="مطبوعات وملفات هوية مياسا" data-title-en="Mayyasa Stationery & Folder" data-sub-ar="Mayyasa Cat House" data-sub-en="Mayyasa Cat House">
+              <div class="work-media"><img src="assets/mayyasa-1.jpg" alt="مطبوعات هوية مياسا" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="مطبوعات وملفات الهوية" data-en="Stationery & Folder">مطبوعات وملفات الهوية</h4>
+                <span>Mayyasa Cat House</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="بروشور تعريفي - عالم القطط" data-title-en="Mayyasa Brand Brochure" data-sub-ar="Mayyasa Cat House" data-sub-en="Mayyasa Cat House">
+              <div class="work-media"><img src="assets/mayyasa-2.jpg" alt="بروشور مياسا" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="تصميم البروشور التعريفي" data-en="Brand Brochure">تصميم البروشور التعريفي</h4>
+                <span>Mayyasa Cat House</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="بطاقة الترحيب الرقمية - مياسا" data-title-en="Mayyasa Welcome Card" data-sub-ar="Mayyasa Cat House" data-sub-en="Mayyasa Cat House">
+              <div class="work-media"><img src="assets/mayyasa-3.jpg" alt="بطاقة مياسا" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="بطاقة الهوية الرقمية" data-en="Digital Brand Card">بطاقة الهوية الرقمية</h4>
+                <span>Mayyasa Cat House</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="نمط الهوية البصرية (Pattern) - مياسا" data-title-en="Mayyasa Brand Pattern Print" data-sub-ar="Mayyasa Cat House" data-sub-en="Mayyasa Cat House">
+              <div class="work-media"><img src="assets/mayyasa-4.jpg" alt="نمط مياسا" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="تطبيق النمط البصري" data-en="Brand Pattern Roll">تطبيق النمط البصري</h4>
+                <span>Mayyasa Cat House</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="sub-group">
+          <div class="sub-group-head">
+            <h4 data-ar="شعار وتغليف علامة BURGER" data-en="BURGER — Logo & Packaging System">شعار وتغليف علامة BURGER</h4>
+          </div>
+          <div class="work-grid cols-3">
+            <article class="work-card" tabindex="0" data-title-ar="تصميم شعار BURGER" data-title-en="BURGER Brand Logo" data-sub-ar="BURGER Branding" data-sub-en="BURGER Branding">
+              <div class="work-media"><img src="assets/burger-logo.png" alt="شعار البرجر" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="الشعار الرئيسي للعلامة" data-en="Primary Brand Logo">الشعار الرئيسي للعلامة</h4>
+                <span>BURGER Branding</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="موكاب علب التغليف - BURGER" data-title-en="BURGER Packaging Box Mockup" data-sub-ar="Packaging Design" data-sub-en="Packaging Design">
+              <div class="work-media"><img src="assets/burger-mockup-1.png" alt="موكاب علبة البرجر" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="موكاب علب التغليف" data-en="3D Packaging Mockup">موكاب علب التغليف</h4>
+                <span>Packaging Design</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="مخطط القص والطباعة (Dieline) - BURGER" data-title-en="BURGER Box Dieline & Dimensions" data-sub-ar="Print Production" data-sub-en="Print Production">
+              <div class="work-media"><img src="assets/burger-mockup-2.png" alt="مخطط علبة البرجر" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="مخطط القص والأبعاد الهندسية" data-en="Packaging Dieline (6×12 cm)">مخطط القص والأبعاد الهندسية</h4>
+                <span>Print Production</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="sub-group">
+          <div class="sub-group-head">
+            <h4 data-ar="هوية توليب فلاورد والهوية الشخصية" data-en="Tulip Flowered & Personal Identity">هوية توليب فلاورد والهوية الشخصية</h4>
+          </div>
+          <div class="work-grid cols-3">
+            <article class="work-card" tabindex="0" data-title-ar="شعار وهوية توليب فلاورد للورود والهدايا" data-title-en="Tulip Flowered Brand Identity" data-sub-ar="شعار وهوية بصرية" data-sub-en="Logo & Visual Identity">
+              <div class="work-media"><img src="assets/tulip-logo.jpg" alt="توليب فلاورد" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="توليب فلاورد للورود والهدايا" data-en="Tulip Flowered">توليب فلاورد للورود والهدايا</h4>
+                <span data-ar="شعار وهوية بصرية" data-en="Logo & Visual Identity">شعار وهوية بصرية</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="بناء الشبكة الهندسية لشعار Dana Design" data-title-en="Dana Design Logo Construction Grid" data-sub-ar="Dana Design" data-sub-en="Dana Design">
+              <div class="work-media"><img src="assets/dana-logo-grid.jpg" alt="شبكة شعار دانا" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="الشبكة الهندسية وبطاقة العمل" data-en="Logo Grid & Business Card">الشبكة الهندسية وبطاقة العمل</h4>
+                <span>Dana Design</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="تطبيقات الهوية الشخصية - Dana Design" data-title-en="Dana Design Workspace Mockup" data-sub-ar="Dana Design" data-sub-en="Dana Design">
+              <div class="work-media"><img src="assets/dana-workspace.png" alt="مساحة عمل دانا ديزاين" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="تطبيقات الهوية على المنتجات" data-en="Brand Collateral Mockup">تطبيقات الهوية على المنتجات</h4>
+                <span>Dana Design</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. قسم تصاميم السوشيال ميديا والإعلانات -->
+      <section id="social" class="category-block reveal" data-category="social">
+        <div class="category-header">
+          <div>
+            <span class="category-index">03</span>
+            <h3 data-ar="السوشيال ميديا والحملات الإعلانية" data-en="Social Media & Ad Campaigns">السوشيال ميديا والحملات الإعلانية</h3>
+          </div>
+          <span class="category-pill" data-ar="17 تصميماً عبر 4 قطاعات" data-en="17 Visuals Across 4 Industries">17 تصميماً عبر 4 قطاعات</span>
+        </div>
+
+        <div class="sub-group">
+          <div class="sub-group-head">
+            <h4 data-ar="حملة مجوهرات الزمرد والذهب (Timeless Elegance)" data-en="Timeless Elegance — Emerald & Gold Campaign">حملة مجوهرات الزمرد والذهب (Timeless Elegance)</h4>
+          </div>
+          <div class="work-grid cols-5">
+            <article class="work-card" tabindex="0" data-title-ar="قلادة الزمرد والذهب الفاخرة" data-title-en="Emerald & Gold Pendant" data-sub-ar="Timeless Elegance" data-sub-en="Timeless Elegance">
+              <div class="work-media"><img src="assets/jewelry-1.jpg" alt="قلادة الزمرد" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="قلادة الزمرد" data-en="Emerald Pendant">قلادة الزمرد</h4>
+                <span>Timeless Elegance</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="خاتم الزمرد الفاخر" data-title-en="Luxury Emerald Ring" data-sub-ar="Timeless Elegance" data-sub-en="Timeless Elegance">
+              <div class="work-media"><img src="assets/jewelry-2.jpg" alt="خاتم الزمرد" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="خاتم الزمرد" data-en="Emerald Ring">خاتم الزمرد</h4>
+                <span>Timeless Elegance</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="أقراط زمردية فاخرة" data-title-en="Luxury Emerald Earrings" data-sub-ar="Timeless Elegance" data-sub-en="Timeless Elegance">
+              <div class="work-media"><img src="assets/jewelry-3.jpg" alt="أقراط زمردية" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="أقراط الزمرد" data-en="Emerald Earrings">أقراط الزمرد</h4>
+                <span>Timeless Elegance</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="سوار الزمرد الفاخر" data-title-en="Luxury Emerald Bracelet" data-sub-ar="Timeless Elegance" data-sub-en="Timeless Elegance">
+              <div class="work-media"><img src="assets/jewelry-4.jpg" alt="سوار الزمرد" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="سوار الزمرد" data-en="Emerald Bracelet">سوار الزمرد</h4>
+                <span>Timeless Elegance</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="ساعة بلمسات زمردية ذهبية" data-title-en="Emerald & Gold Luxury Watch" data-sub-ar="Timeless Elegance" data-sub-en="Timeless Elegance">
+              <div class="work-media"><img src="assets/jewelry-5.jpg" alt="ساعة زمردية" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="ساعة الزمرد" data-en="Emerald Watch">ساعة الزمرد</h4>
+                <span>Timeless Elegance</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="sub-group">
+          <div class="sub-group-head">
+            <h4 data-ar="إعلانات الصيدليات والعناية بالبشرة والشعر" data-en="Pharmacy, Skincare & Haircare Ads">إعلانات الصيدليات والعناية بالبشرة والشعر</h4>
+          </div>
+          <div class="work-grid cols-4">
+            <article class="work-card" tabindex="0" data-title-ar="إعلان غسول Bioderma Sébium" data-title-en="Bioderma Sébium Gel Ad" data-sub-ar="صيدليات المدينة وبلال" data-sub-en="Pharmacy Campaign">
+              <div class="work-media"><img src="assets/pharmacy-1.jpeg" alt="Bioderma" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4>Bioderma Sébium</h4>
+                <span data-ar="صيدليات المدينة وبلال" data-en="Pharmacy Campaign">صيدليات المدينة وبلال</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="مجموعة Diadermine للعناية بالبشرة" data-title-en="Diadermine Lift Phyto Retinol" data-sub-ar="صيدليات المدينة وبلال" data-sub-en="Skincare Ad">
+              <div class="work-media"><img src="assets/pharmacy-2.jpeg" alt="Diadermine" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4>Diadermine Retinol</h4>
+                <span data-ar="صيدليات المدينة وبلال" data-en="Skincare Ad">صيدليات المدينة وبلال</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="إعلان HAIRTONIC بالبيوتين" data-title-en="HAIRTONIC Biotin Supplement" data-sub-ar="العناية بالشعر" data-sub-en="Haircare Campaign">
+              <div class="work-media"><img src="assets/pharmacy-3.jpeg" alt="Hairtonic" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4>HAIRTONIC</h4>
+                <span data-ar="العناية بالشعر" data-en="Haircare Campaign">العناية بالشعر</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="مكمل Sansoimune Plus للأطفال" data-title-en="Sansoimune Plus Infographic" data-sub-ar="إنفوجرافيك دوائي" data-sub-en="Medical Infographic">
+              <div class="work-media"><img src="assets/pharmacy-4.jpg" alt="Sansoimune Plus" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4>Sansoimune Plus</h4>
+                <span data-ar="إنفوجرافيك دوائي" data-en="Medical Infographic">إنفوجرافيك دوائي</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="sub-group">
+          <div class="sub-group-head">
+            <h4 data-ar="إعلانات الاتصالات والهواتف الذكية" data-en="Telecom & Smartphone Campaigns">إعلانات الاتصالات والهواتف الذكية</h4>
+          </div>
+          <div class="work-grid cols-4">
+            <article class="work-card" tabindex="0" data-title-ar="حملة Jawwal Pay - وطن للاتصالات" data-title-en="Jawwal Pay Promo — Watan Telecom" data-sub-ar="وطن للاتصالات" data-sub-en="Watan Telecom">
+              <div class="work-media"><img src="assets/telecom-1.jpeg" alt="Jawwal Pay" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4>Jawwal Pay</h4>
+                <span data-ar="وطن للاتصالات" data-en="Watan Telecom">وطن للاتصالات</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="باقات الإنترنت - وطن للاتصالات" data-title-en="Internet Speed Packages" data-sub-ar="وطن للاتصالات" data-sub-en="Watan Telecom">
+              <div class="work-media"><img src="assets/telecom-2.jpeg" alt="باقات إنترنت" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="باقات الإنترنت" data-en="Internet Packages">باقات الإنترنت</h4>
+                <span data-ar="وطن للاتصالات" data-en="Watan Telecom">وطن للاتصالات</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="إعلان iPhone 13 Pro Max" data-title-en="iPhone 13 Pro Max Ad" data-sub-ar="تصميم إعلاني تقني" data-sub-en="Tech Product Ad">
+              <div class="work-media"><img src="assets/telecom-3.jpeg" alt="iPhone 13 Pro Max" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4>iPhone 13 Pro Max</h4>
+                <span data-ar="تصميم إعلاني تقني" data-en="Tech Product Ad">تصميم إعلاني تقني</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="إعلان iPhone 13" data-title-en="iPhone 13 Ad" data-sub-ar="تصميم إعلاني تقني" data-sub-en="Tech Product Ad">
+              <div class="work-media"><img src="assets/telecom-4.jpeg" alt="iPhone 13" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4>iPhone 13</h4>
+                <span data-ar="تصميم إعلاني تقني" data-en="Tech Product Ad">تصميم إعلاني تقني</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="sub-group">
+          <div class="sub-group-head">
+            <h4 data-ar="إعلانات المطاعم، الأزياء والإنفوجرافيك التوعوي" data-en="Food, Fashion & Awareness Infographics">إعلانات المطاعم، الأزياء والإنفوجرافيك التوعوي</h4>
+          </div>
+          <div class="work-grid cols-4">
+            <article class="work-card" tabindex="0" data-title-ar="إعلان BURGER التجاري" data-title-en="Commercial Burger Ad" data-sub-ar="إعلان مطاعم" data-sub-en="Food Advertising">
+              <div class="work-media"><img src="assets/social-burger.jpeg" alt="إعلان برجر" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4>BURGER Commercial</h4>
+                <span data-ar="إعلان مطاعم" data-en="Food Advertising">إعلان مطاعم</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="بوست قهوة مزازيك" data-title-en="Mazazik Coffee Social Ad" data-sub-ar="تصميم سوشيال ميديا" data-sub-en="Social Media Post">
+              <div class="work-media"><img src="assets/social-coffee.webp" alt="قهوة مزازيك" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="قهوة مزازيك" data-en="Mazazik Coffee">قهوة مزازيك</h4>
+                <span data-ar="تصميم سوشيال ميديا" data-en="Social Media Post">تصميم سوشيال ميديا</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="إعلان حقائب PRADA" data-title-en="PRADA Fashion Social Ad" data-sub-ar="إعلان أزياء" data-sub-en="Fashion Ad">
+              <div class="work-media"><img src="assets/social-prada.jpg" alt="Prada Ad" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4>PRADA Luxury</h4>
+                <span data-ar="إعلان أزياء" data-en="Fashion Ad">إعلان أزياء</span>
+              </div>
+            </article>
+
+            <article class="work-card" tabindex="0" data-title-ar="إنفوجرافيك الحد من هدر الطعام - إطعام" data-title-en="Food Waste Awareness Infographic" data-sub-ar="إنفوجرافيك توعوي" data-sub-en="Awareness Infographic">
+              <div class="work-media"><img src="assets/social-it3am.jpg" alt="مبادرة إطعام" loading="lazy" /></div>
+              <div class="work-meta">
+                <h4 data-ar="مبادرة إطعام" data-en="Food Waste Infographic">مبادرة إطعام</h4>
+                <span data-ar="إنفوجرافيك توعوي" data-en="Awareness Infographic">إنفوجرافيك توعوي</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. قسم النمذجة ثلاثية الأبعاد -->
+      <section id="blender" class="category-block reveal" data-category="blender">
+        <div class="category-header">
+          <div>
+            <span class="category-index">04</span>
+            <h3 data-ar="النمذجة ثلاثية الأبعاد وتحريك المنتجات (Blender)" data-en="3D Modeling & Product Animation (Blender)">النمذجة ثلاثية الأبعاد وتحريك المنتجات (Blender)</h3>
+          </div>
+          <span class="category-pill" data-ar="إضاءة وخامات وإخراج سينمائي" data-en="Lighting, Shaders & Motion">إضاءة وخامات وإخراج سينمائي</span>
+        </div>
+
+        <div class="video-grid">
+          <article class="video-card">
+            <div class="video-frame">
+              <video controls preload="metadata" playsinline>
+                <source src="assets/3d-aroma.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="video-info">
+              <span class="video-tag">BLENDER 3D · MOTION</span>
+              <h4 data-ar="إعلان منتج AROMA ثلاثي الأبعاد" data-en="AROMA 3D Product Animation">إعلان منتج AROMA ثلاثي الأبعاد</h4>
+              <p data-ar="نمذجة، خامات، إضاءة وتحريك سينمائي متكامل باستخدام Blender." data-en="Full 3D modeling, shaders, lighting, and cinematic motion built in Blender.">نمذجة، خامات، إضاءة وتحريك سينمائي متكامل باستخدام Blender.</p>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-frame">
+              <video controls preload="metadata" playsinline>
+                <source src="assets/3d-iphone18.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="video-info">
+              <span class="video-tag">BLENDER 3D · COMMERCIAL</span>
+              <h4 data-ar="إعلان iPhone 18 Pro ثلاثي الأبعاد" data-en="iPhone 18 Pro 3D Commercial Ad">إعلان iPhone 18 Pro ثلاثي الأبعاد</h4>
+              <p data-ar="إخراج إعلاني 3D احترافي وحركة كاميرا ديناميكية لعرض تفاصيل المنتج." data-en="Commercial 3D product showcase featuring dynamic camera choreography.">إخراج إعلاني 3D احترافي وحركة كاميرا ديناميكية لعرض تفاصيل المنتج.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- قسم طلب الخدمة والتسعير -->
+  <section id="services" class="services-section reveal">
+    <div class="container">
+      <div class="services-shell">
+        <div class="services-copy">
+          <span class="section-kicker" data-ar="آلية العمل والتسعير" data-en="PROJECT INQUIRY">آلية العمل والتسعير</span>
+          <h2 data-ar="لنبدأ بناء مشروعك القادم باحترافية" data-en="Let’s build your next visual milestone">لنبدأ بناء مشروعك القادم باحترافية</h2>
+          <p data-ar="اختر نوع الخدمة المطلوبة وأرسل طلبك مباشرة عبر واتساب لمناقشة نطاق العمل، الجدول الزمني، والتكلفة المناسبة لمشروعك." data-en="Select the service you need and send your brief directly on WhatsApp to discuss scope, timeline, and a tailored quote.">
+            اختر نوع الخدمة المطلوبة وأرسل طلبك مباشرة عبر واتساب لمناقشة نطاق العمل، الجدول الزمني، والتكلفة المناسبة لمشروعك.
+          </p>
+          <ul class="service-pillars">
+            <li data-ar="دراسة دقيقة لطبيعة العلامة التجارية والجمهور المستهدف" data-en="Strategic discovery tailored to your brand and audience">دراسة دقيقة لطبيعة العلامة التجارية والجمهور المستهدف</li>
+            <li data-ar="تسليم ملفات احترافية جاهزة للطباعة والنشر الرقمي" data-en="Print-ready and digital-optimized deliverables">تسليم ملفات احترافية جاهزة للطباعة والنشر الرقمي</li>
+            <li data-ar="تسعير مرن وواضح يُحدَّد حسب متطلبات كل مشروع" data-en="Transparent, scope-based pricing tailored to your goals">تسعير مرن وواضح يُحدَّد حسب متطلبات كل مشروع</li>
+          </ul>
+        </div>
+
+        <div class="service-picker">
+          <label for="serviceSelect" data-ar="اختر الخدمة المطلوبة" data-en="Select a Service">اختر الخدمة المطلوبة</label>
+          <div class="select-wrap">
+            <select id="serviceSelect">
+              <option value="هوية بصرية وشعار" data-ar="هوية بصرية وشعار" data-en="Brand identity & logo">هوية بصرية وشعار</option>
+              <option value="تصاميم سوشيال ميديا" data-ar="تصاميم سوشيال ميديا" data-en="Social media designs">تصاميم سوشيال ميديا</option>
+              <option value="تصميم إعلانات وحملات" data-ar="تصميم إعلانات وحملات" data-en="Advertising & campaigns">تصميم إعلانات وحملات</option>
+              <option value="تصميم تغليف وموكاب" data-ar="تصميم تغليف وموكاب" data-en="Packaging & mockups">تصميم تغليف وموكاب</option>
+              <option value="نمذجة وتحريك ثلاثي الأبعاد Blender" data-ar="نمذجة وتحريك ثلاثي الأبعاد Blender" data-en="3D modeling & animation (Blender)">نمذجة وتحريك ثلاثي الأبعاد Blender</option>
+              <option value="خدمة أخرى / استفسار عام" data-ar="خدمة أخرى / استفسار عام" data-en="Other service / General inquiry">خدمة أخرى / استفسار عام</option>
+            </select>
+          </div>
+          <a id="serviceWhatsApp" class="btn btn-primary btn-full" href="https://wa.me/970567690523" target="_blank" rel="noopener" data-ar="طلب السعر والتفاصيل عبر واتساب" data-en="Request Pricing on WhatsApp">
+            طلب السعر والتفاصيل عبر واتساب
+          </a>
+          <p class="service-hint" data-ar="الرد مباشر لمناقشة التفاصيل وتحديد عرض السعر المناسب." data-en="Direct response to align on scope and prepare your custom quote.">
+            الرد مباشر لمناقشة التفاصيل وتحديد عرض السعر المناسب.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم الإنجازات والأرقام -->
+  <section id="statistics" class="statistics-section reveal" aria-label="إنجازات وأرقام">
+    <div class="container">
+      <div class="section-header compact">
+        <span class="section-kicker" data-ar="إنجازات وأرقام" data-en="STUDIO METRICS">إنجازات وأرقام</span>
+        <h2 data-ar="بصمة إبداعية بالأرقام" data-en="Creative Impact in Numbers">بصمة إبداعية بالأرقام</h2>
+        <p data-ar="مؤشرات تعكس ثقة العملاء وتفاعلهم المستمر مع أعمال Dana Design." data-en="Milestones reflecting client trust and ongoing engagement with Dana Design.">
+          مؤشرات تعكس ثقة العملاء وتفاعلهم المستمر مع أعمال Dana Design.
+        </p>
+      </div>
+
+      <div class="stats-grid">
+        <!-- عدّلي أي رقم من هنا مباشرة وسيظهر مع الحركة تلقائياً -->
+        <article class="stat-card">
+          <span class="stat-label" data-ar="زيارة للموقع" data-en="Website Visits">زيارة للموقع</span>
+          <strong class="stat-number" data-count="1280">1280</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label" data-ar="زيارة اليوم" data-en="Visits Today">زيارة اليوم</span>
+          <strong class="stat-number" data-count="340">340</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label" data-ar="نقرة على واتساب" data-en="WhatsApp Clicks">نقرة على واتساب</span>
+          <strong class="stat-number" data-count="186">186</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label" data-ar="نقرة على إنستغرام" data-en="Instagram Clicks">نقرة على إنستغرام</span>
+          <strong class="stat-number" data-count="275">275</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label" data-ar="مشاهدة للأعمال" data-en="Portfolio Views">مشاهدة للأعمال</span>
+          <strong class="stat-number" data-count="920">920</strong>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم التواصل المباشر -->
+  <section id="contact" class="contact-section reveal">
+    <div class="container">
+      <div class="contact-banner">
+        <div class="contact-copy">
+          <span class="section-kicker light" data-ar="تواصل مباشر" data-en="DIRECT CONTACT">تواصل مباشر</span>
+          <h2 data-ar="هل لديك مشروع أو فكرة تصميم؟" data-en="Have a Project or Design Brief?">هل لديك مشروع أو فكرة تصميم؟</h2>
+          <p data-ar="يسعدني تواصلك المباشر لمناقشة هويتك البصرية، حملات السوشيال ميديا، أو مشاريع الـ 3D." data-en="Reach out directly to discuss your brand identity, social media campaigns, or 3D visualization projects.">
+            يسعدني تواصلك المباشر لمناقشة هويتك البصرية، حملات السوشيال ميديا، أو مشاريع الـ 3D.
+          </p>
+        </div>
+
+        <div class="contact-cards">
+          <a href="https://wa.me/970567690523" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-badge">WA</span>
+            <div>
+              <small data-ar="واتساب / اتصال مباشر" data-en="WhatsApp / Direct Call">واتساب / اتصال مباشر</small>
+              <strong dir="ltr">+970 56 769 0523</strong>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/dana.design01/" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-badge">IG</span>
+            <div>
+              <small data-ar="حساب إنستغرام الرسمي" data-en="Official Instagram">حساب إنستغرام الرسمي</small>
+              <strong dir="ltr">@dana.design01</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- التذييل -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="assets/dana-logo.svg" alt="Dana Design" />
+        <div>
+          <strong>DANA DESIGN</strong>
+          <span data-ar="استوديو التصميم الجرافيكي والنمذجة ثلاثية الأبعاد" data-en="Graphic Design & 3D Visualization Studio">استوديو التصميم الجرافيكي والنمذجة ثلاثية الأبعاد</span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#hero" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <a href="#portfolio" data-ar="المعرض" data-en="Portfolio">المعرض</a>
+        <a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a>
+        <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+      </div>
+
+      <p class="footer-copy" data-ar="© 2026 دانا ديزاين — جميع الحقوق محفوظة" data-en="© 2026 Dana Design — All Rights Reserved">© 2026 دانا ديزاين — جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <!-- زر العودة للأعلى -->
+  <button id="backToTop" class="back-to-top" type="button" aria-label="العودة للأعلى">↑</button>
+
+  <!-- نافذة معاينة الأعمال الاحترافية -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="lightbox-toolbar">
+      <span id="lightboxCounter" class="lightbox-counter">1 / 1</span>
+      <button id="lightboxClose" class="lightbox-btn" type="button" aria-label="إغلاق">×</button>
+    </div>
+    <button id="lightboxPrev" class="lightbox-nav prev" type="button" aria-label="السابق">‹</button>
+    <figure class="lightbox-stage">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption>
+        <strong id="lightboxTitle"></strong>
+        <span id="lightboxSub"></span>
+      </figcaption>
+    </figure>
+    <button id="lightboxNext" class="lightbox-nav next" type="button" aria-label="التالي">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
