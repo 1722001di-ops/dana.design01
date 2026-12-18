@@ -11,8 +11,26 @@ document.addEventListener("DOMContentLoaded", () => {
   const navLinks = document.getElementById("navLinks");
   const serviceSelect = document.getElementById("serviceSelect");
   const serviceWhatsApp = document.getElementById("serviceWhatsApp");
+  const inquiryForm = document.getElementById("inquiryForm");
+  const inquirySubmit = document.getElementById("inquirySubmit");
+  const formStatus = document.getElementById("formStatus");
+  const clientName = document.getElementById("clientName");
+  const clientContact = document.getElementById("clientContact");
+  const clientDetails = document.getElementById("clientDetails");
 
   const WHATSAPP_NUMBER = "970567690523";
+  let formStatusKey = "";
+
+  const FORM_MESSAGES = {
+    ar: {
+      submit: "إرسال الطلب عبر واتساب",
+      opened: "تم تجهيز بياناتك وفتح واتساب — اضغط إرسال داخل التطبيق ليصلني طلبك فوراً."
+    },
+    en: {
+      submit: "Send Inquiry on WhatsApp",
+      opened: "Your details are ready in WhatsApp — tap Send in the app to complete your request."
+    }
+  };
 
   // 1. إدارة المظهر (نهاري / ليلي)
   let currentTheme = localStorage.getItem("dana_theme") || "light";
@@ -47,17 +65,26 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelectorAll("[data-ar][data-en]").forEach((el) => {
       el.textContent = el.getAttribute(`data-${lang}`);
     });
+    document.querySelectorAll("[data-placeholder-ar][data-placeholder-en]").forEach((el) => {
+      el.setAttribute("placeholder", el.getAttribute(`data-placeholder-${lang}`));
+    });
+
     updateServiceWhatsApp();
+    renderFormStatus();
   }
 
   // 3. ربط الخدمة المختارة برسالة واتساب
+  function getSelectedServiceLabel() {
+    if (!serviceSelect) return "";
+    const option = serviceSelect.options[serviceSelect.selectedIndex];
+    return currentLang === "en"
+      ? option?.getAttribute("data-en") || option?.textContent || ""
+      : option?.getAttribute("data-ar") || option?.value || "";
+  }
+
   function updateServiceWhatsApp() {
     if (!serviceSelect || !serviceWhatsApp) return;
-    const option = serviceSelect.options[serviceSelect.selectedIndex];
-    const serviceName =
-      currentLang === "en"
-        ? option.getAttribute("data-en") || option.textContent
-        : option.getAttribute("data-ar") || option.value;
+    const serviceName = getSelectedServiceLabel();
 
     const msg =
       currentLang === "en"
@@ -69,7 +96,70 @@ document.addEventListener("DOMContentLoaded", () => {
 
   serviceSelect?.addEventListener("change", updateServiceWhatsApp);
 
-  // 4. قائمة الجوال
+  // 4. إرسال بيانات النموذج مرتّبة مباشرة إلى واتساب
+  function setFormStatus(key, type) {
+    formStatusKey = key;
+    if (!formStatus) return;
+    formStatus.className = "form-status";
+    if (!key) {
+      formStatus.textContent = "";
+      return;
+    }
+    formStatus.textContent = FORM_MESSAGES[currentLang][key] || "";
+    if (type) formStatus.classList.add(`is-${type}`);
+  }
+
+  function renderFormStatus() {
+    if (formStatus && formStatusKey) {
+      formStatus.textContent = FORM_MESSAGES[currentLang][formStatusKey] || "";
+    }
+    if (inquirySubmit) {
+      inquirySubmit.textContent = FORM_MESSAGES[currentLang].submit;
+    }
+  }
+
+  inquiryForm?.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const honeypot = inquiryForm.querySelector('input[name="_gotcha"]');
+    if (honeypot?.value) return;
+
+    const name = (clientName?.value || "").trim();
+    const contact = (clientContact?.value || "").trim();
+    const details = (clientDetails?.value || "").trim();
+    const service = getSelectedServiceLabel();
+
+    const lines =
+      currentLang === "en"
+        ? [
+            "Hello Dana Design, I have a new project inquiry:",
+            `• Name: ${name}`,
+            `• Contact: ${contact}`,
+            `• Service: ${service}`,
+            ...(details ? [`• Details: ${details}`] : [])
+          ]
+        : [
+            "مرحباً دانا ديزاين، عندي طلب تصميم جديد من الموقع:",
+            `• الاسم: ${name}`,
+            `• وسيلة التواصل: ${contact}`,
+            `• الخدمة: ${service}`,
+            ...(details ? [`• التفاصيل: ${details}`] : [])
+          ];
+
+    const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+    const popup = window.open(waUrl, "_blank");
+    if (popup) {
+      popup.opener = null;
+    } else {
+      window.location.href = waUrl;
+    }
+
+    inquiryForm.reset();
+    updateServiceWhatsApp();
+    setFormStatus("opened", "success");
+  });
+
+  // 5. قائمة الجوال
   menuToggle?.addEventListener("click", () => {
     const isOpen = navLinks.classList.toggle("open");
     menuToggle.setAttribute("aria-expanded", String(isOpen));
@@ -82,7 +172,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 5. شريط التقدم + تمييز الرابط النشط + زر العودة للأعلى
+  // 6. شريط التقدم + تمييز الرابط النشط + زر العودة للأعلى
   const sections = document.querySelectorAll("section[id], main[id]");
   const navItems = document.querySelectorAll(".nav-link");
 
@@ -112,7 +202,7 @@ document.addEventListener("DOMContentLoaded", () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
-  // 6. فلترة معرض الأعمال
+  // 7. فلترة معرض الأعمال
   const filterBtns = document.querySelectorAll(".filter-btn");
   const categoryBlocks = document.querySelectorAll(".category-block");
 
@@ -129,7 +219,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 7. نافذة معاينة الأعمال (Lightbox) مع التنقل بالأسهم
+  // 8. نافذة معاينة الأعمال (Lightbox) مع التنقل بالأسهم
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightboxImg");
   const lightboxTitle = document.getElementById("lightboxTitle");
@@ -200,7 +290,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.key === "ArrowRight") stepLightbox(currentLang === "ar" ? -1 : 1);
   });
 
-  // 8. عدادات الإحصائيات عند الظهور
+  // 9. عدادات الإحصائيات عند الظهور
   const statNumbers = document.querySelectorAll(".stat-number");
   if ("IntersectionObserver" in window && statNumbers.length) {
     const statsObserver = new IntersectionObserver(
@@ -230,7 +320,7 @@ document.addEventListener("DOMContentLoaded", () => {
     statNumbers.forEach((el) => statsObserver.observe(el));
   }
 
-  // 9. الظهور المتدرج للأقسام
+  // 10. الظهور المتدرج للأقسام
   const revealEls = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
     const revealObserver = new IntersectionObserver(
